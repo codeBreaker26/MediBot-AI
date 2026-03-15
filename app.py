@@ -3,6 +3,8 @@ from core.chain import get_answer
 from config.settings import GEMINI_MODEL
 from utils.helpers import validate_env, sanitize, needs_disclaimer
 
+import utils.transport
+import utils.session
 # ── Page config ───────────────────────────────────────────────────────────────
 st.set_page_config(
     page_title="MediBotIQ",
